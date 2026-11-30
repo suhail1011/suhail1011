@@ -13,10 +13,15 @@
 - **Data:** Apache Spark · Databricks · Pandas · Polars · MongoDB · Redis
 - **MLOps & serving:** Docker · MLflow · FastAPI · gRPC · GitHub Actions · Microsoft Azure
 
+## Featured
+
+**[agentic-rag-blueprint](https://github.com/suhail1011/agentic-rag-blueprint)**: production-style agentic RAG with Pydantic AI and Qdrant. Hybrid dense + BM25 search, cross-encoder reranking, citations validated against retrieved text, prompt-injection guardrails, pydantic-evals, FastAPI and Docker. Live demo: [Ask the EU AI Act](https://huggingface.co/spaces/Suhail1011/ask-eu-ai-act) on Hugging Face Spaces.
+
 ## Open-source
 
 | Project | What it does |
 | --- | --- |
+| [agentic-rag-blueprint](https://github.com/suhail1011/agentic-rag-blueprint) | Agentic RAG with Pydantic AI and Qdrant: hybrid search, reranking, validated citations, evals |
 | [ai-job-search](https://github.com/suhail1011/ai-job-search) | Local-first AI job application framework built on Claude Code: evaluates postings, tailors CVs, writes cover letters, preps interviews |
 | [custom-asr](https://github.com/suhail1011/custom-asr) | Reproducible noisy-speech ASR benchmark (URGENT 2024, NVIDIA NeMo): clean vs. noisy WER/CER with bootstrap confidence intervals |
 | [asr-dataset-generator](https://github.com/suhail1011/asr-dataset-generator) | Record and package your own ASR datasets |
