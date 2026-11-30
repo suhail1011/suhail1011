@@ -20,6 +20,7 @@
 | [ai-job-search](https://github.com/suhail1011/ai-job-search) | Local-first AI job application framework built on Claude Code: evaluates postings, tailors CVs, writes cover letters, preps interviews |
 | [custom-asr](https://github.com/suhail1011/custom-asr) | Reproducible noisy-speech ASR benchmark (URGENT 2024, NVIDIA NeMo): clean vs. noisy WER/CER with bootstrap confidence intervals |
 | [asr-dataset-generator](https://github.com/suhail1011/asr-dataset-generator) | Record and package your own ASR datasets |
+| [jira-plugin-ticket-response](https://github.com/suhail1011/jira-plugin-ticket-response) | Atlassian Forge app that answers new Jira tickets with an LLM grounded in Confluence docs (RAG) |
 
 🤗 Models, datasets and demos: [huggingface.co/Suhail1011](https://huggingface.co/Suhail1011)
 
