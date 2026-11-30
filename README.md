@@ -1,0 +1,28 @@
+# Hi, I'm Suhail 👋
+
+**ML Engineer & Data Scientist in Berlin.** I take AI products from proof-of-concept to production: LLMs and agentic RAG, speech AI, computer vision and time-series, plus the MLOps that keeps them running.
+
+- 🧠 **Now:** building enterprise LLM / agentic RAG systems and speech-to-speech pipelines at [semvox](https://www.semvox.de)
+- 🔬 **Before:** Research Scientist at Fraunhofer IBMT, working on medical speech AI for automated clinical documentation
+- 🎓 M.Sc. Biomedical Engineering (Data Science), grade 1.1 · 3 AI patents · 2 publications
+
+## What I work with
+
+- **LLMs & agents:** Pydantic · LangGraph · LangChain · OpenAI · Ollama · Unsloth · Langfuse · RAG · FAISS · ChromaDB
+- **ML / DL:** PyTorch · TensorFlow · Hugging Face Transformers · Whisper · NLTK
+- **Data:** Apache Spark · Databricks · Pandas · Polars · MongoDB · Redis
+- **MLOps & serving:** Docker · MLflow · FastAPI · gRPC · GitHub Actions · Microsoft Azure
+
+## Open-source
+
+| Project | What it does |
+| --- | --- |
+| [ai-job-search](https://github.com/suhail1011/ai-job-search) | Local-first AI job application framework built on Claude Code: evaluates postings, tailors CVs, writes cover letters, preps interviews |
+| [custom-asr](https://github.com/suhail1011/custom-asr) | Reproducible noisy-speech ASR benchmark (URGENT 2024, NVIDIA NeMo): clean vs. noisy WER/CER with bootstrap confidence intervals |
+| [asr-dataset-generator](https://github.com/suhail1011/asr-dataset-generator) | Record and package your own ASR datasets |
+
+🤗 Models, datasets and demos: [huggingface.co/Suhail1011](https://huggingface.co/Suhail1011)
+
+## Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/suhail-ahamed-6ba483178) · [Hugging Face](https://huggingface.co/Suhail1011)
