@@ -23,6 +23,7 @@
 | --- | --- |
 | [agentic-rag-blueprint](https://github.com/suhail1011/agentic-rag-blueprint) | Agentic RAG with Pydantic AI and Qdrant: hybrid search, reranking, validated citations, evals |
 | [ai-job-search](https://github.com/suhail1011/ai-job-search) | Local-first AI job application framework built on Claude Code: evaluates postings, tailors CVs, writes cover letters, preps interviews |
+| [whisper-malayalam](https://github.com/suhail1011/whisper-malayalam) | LoRA fine-tuning of Whisper large-v3-turbo for Malayalam on a free Colab T4, with a Malayalam-aware normalizer, speaker-disjoint splits and bootstrap CIs |
 | [custom-asr](https://github.com/suhail1011/custom-asr) | Reproducible noisy-speech ASR benchmark (URGENT 2024, NVIDIA NeMo): clean vs. noisy WER/CER with bootstrap confidence intervals |
 | [asr-dataset-generator](https://github.com/suhail1011/asr-dataset-generator) | Record and package your own ASR datasets |
 | [jira-plugin-ticket-response](https://github.com/suhail1011/jira-plugin-ticket-response) | Atlassian Forge app that answers new Jira tickets with an LLM grounded in Confluence docs (RAG) |
