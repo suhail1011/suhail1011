@@ -17,7 +17,7 @@
 
 **[agentic-rag-blueprint](https://github.com/suhail1011/agentic-rag-blueprint)**: production-style agentic RAG with Pydantic AI and Qdrant. Hybrid dense + BM25 search, cross-encoder reranking, citations validated against retrieved text, prompt-injection guardrails, pydantic-evals, FastAPI and Docker. Live demo: [Ask the EU AI Act](https://huggingface.co/spaces/Suhail1011/ask-eu-ai-act) on Hugging Face Spaces.
 
-**[whisper-malayalam](https://github.com/suhail1011/whisper-malayalam)**: LoRA fine-tune of Whisper large-v3-turbo for Malayalam, trained on a free Colab T4. On a held-out speaker it cuts character error rate from 102.5% (zero-shot) to 8.0%, measured with a Malayalam-aware normalizer, speaker-disjoint splits and bootstrap confidence intervals. Model: [Suhail1011/whisper-large-v3-turbo-malayalam](https://huggingface.co/Suhail1011/whisper-large-v3-turbo-malayalam).
+**[whisper-malayalam](https://github.com/suhail1011/whisper-malayalam)**: LoRA fine-tune of Whisper large-v3-turbo for Malayalam, trained on a free Colab T4. It cuts character error rate to 8.0% on a speaker never seen in training (zero-shot Whisper: over 100%, mostly output in the wrong script), measured with a Malayalam-aware normalizer, speaker-disjoint splits and bootstrap confidence intervals. Model: [Suhail1011/whisper-large-v3-turbo-malayalam](https://huggingface.co/Suhail1011/whisper-large-v3-turbo-malayalam).
 
 **[asr-continuous-training](https://github.com/suhail1011/asr-continuous-training)**: continuous training for Whisper. Pinned dataset revisions, Pydantic-validated configs, MLflow-tracked runs, a statistical eval gate against the published champion, provenance manifests, and automatic model-card publishing from a self-hosted GPU runner.
 
@@ -27,7 +27,7 @@
 | --- | --- |
 | [agentic-rag-blueprint](https://github.com/suhail1011/agentic-rag-blueprint) | Agentic RAG with Pydantic AI and Qdrant: hybrid search, reranking, validated citations, evals |
 | [ai-job-search](https://github.com/suhail1011/ai-job-search) | Local-first AI job application framework built on Claude Code: evaluates postings, tailors CVs, writes cover letters, preps interviews |
-| [whisper-malayalam](https://github.com/suhail1011/whisper-malayalam) | LoRA fine-tuning of Whisper large-v3-turbo for Malayalam: CER 102.5% → 8.0% on a held-out speaker, with a Malayalam-aware normalizer and bootstrap CIs |
+| [whisper-malayalam](https://github.com/suhail1011/whisper-malayalam) | LoRA fine-tuning of Whisper large-v3-turbo for Malayalam: 8.0% CER on an unseen speaker (zero-shot Whisper: >100%, wrong script), with a Malayalam-aware normalizer and bootstrap CIs |
 | [asr-continuous-training](https://github.com/suhail1011/asr-continuous-training) | Continuous-training pipeline for Whisper: pinned data, MLflow, a statistical promotion gate, provenance and Hub publishing |
 | [custom-asr](https://github.com/suhail1011/custom-asr) | Reproducible noisy-speech ASR benchmark (URGENT 2024, NVIDIA NeMo): clean vs. noisy WER/CER with bootstrap confidence intervals |
 | [asr-dataset-generator](https://github.com/suhail1011/asr-dataset-generator) | Record and package your own ASR datasets |
