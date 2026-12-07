@@ -8,7 +8,7 @@
 
 ## What I work with
 
-- **LLMs & agents:** Pydantic · LangGraph · LangChain · OpenAI · Ollama · Unsloth · Langfuse · RAG · FAISS · ChromaDB
+- **LLMs & agents:** Pydantic · Pydantic AI · Qdrant · LangGraph · LangChain · OpenAI · Ollama · Unsloth · Langfuse · RAG · FAISS · ChromaDB
 - **ML / DL:** PyTorch · TensorFlow · Hugging Face Transformers · Whisper · NLTK
 - **Data:** Apache Spark · Databricks · Pandas · Polars · MongoDB · Redis
 - **MLOps & serving:** Docker · MLflow · FastAPI · gRPC · GitHub Actions · Microsoft Azure
@@ -17,13 +17,18 @@
 
 **[agentic-rag-blueprint](https://github.com/suhail1011/agentic-rag-blueprint)**: production-style agentic RAG with Pydantic AI and Qdrant. Hybrid dense + BM25 search, cross-encoder reranking, citations validated against retrieved text, prompt-injection guardrails, pydantic-evals, FastAPI and Docker. Live demo: [Ask the EU AI Act](https://huggingface.co/spaces/Suhail1011/ask-eu-ai-act) on Hugging Face Spaces.
 
+**[whisper-malayalam](https://github.com/suhail1011/whisper-malayalam)**: LoRA fine-tune of Whisper large-v3-turbo for Malayalam, trained on a free Colab T4. On a held-out speaker it cuts character error rate from 102.5% (zero-shot) to 8.0%, measured with a Malayalam-aware normalizer, speaker-disjoint splits and bootstrap confidence intervals. Model: [Suhail1011/whisper-large-v3-turbo-malayalam](https://huggingface.co/Suhail1011/whisper-large-v3-turbo-malayalam).
+
+**[asr-continuous-training](https://github.com/suhail1011/asr-continuous-training)**: continuous training for Whisper. Pinned dataset revisions, Pydantic-validated configs, MLflow-tracked runs, a statistical eval gate against the published champion, provenance manifests, and automatic model-card publishing from a self-hosted GPU runner.
+
 ## Open-source
 
 | Project | What it does |
 | --- | --- |
 | [agentic-rag-blueprint](https://github.com/suhail1011/agentic-rag-blueprint) | Agentic RAG with Pydantic AI and Qdrant: hybrid search, reranking, validated citations, evals |
 | [ai-job-search](https://github.com/suhail1011/ai-job-search) | Local-first AI job application framework built on Claude Code: evaluates postings, tailors CVs, writes cover letters, preps interviews |
-| [whisper-malayalam](https://github.com/suhail1011/whisper-malayalam) | LoRA fine-tuning of Whisper large-v3-turbo for Malayalam on a free Colab T4, with a Malayalam-aware normalizer, speaker-disjoint splits and bootstrap CIs |
+| [whisper-malayalam](https://github.com/suhail1011/whisper-malayalam) | LoRA fine-tuning of Whisper large-v3-turbo for Malayalam: CER 102.5% → 8.0% on a held-out speaker, with a Malayalam-aware normalizer and bootstrap CIs |
+| [asr-continuous-training](https://github.com/suhail1011/asr-continuous-training) | Continuous-training pipeline for Whisper: pinned data, MLflow, a statistical promotion gate, provenance and Hub publishing |
 | [custom-asr](https://github.com/suhail1011/custom-asr) | Reproducible noisy-speech ASR benchmark (URGENT 2024, NVIDIA NeMo): clean vs. noisy WER/CER with bootstrap confidence intervals |
 | [asr-dataset-generator](https://github.com/suhail1011/asr-dataset-generator) | Record and package your own ASR datasets |
 | [jira-plugin-ticket-response](https://github.com/suhail1011/jira-plugin-ticket-response) | Atlassian Forge app that answers new Jira tickets with an LLM grounded in Confluence docs (RAG) |
