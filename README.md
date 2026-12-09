@@ -21,6 +21,8 @@
 
 **[asr-continuous-training](https://github.com/suhail1011/asr-continuous-training)**: continuous training for Whisper. Pinned dataset revisions, Pydantic-validated configs, MLflow-tracked runs, a statistical eval gate against the published champion, provenance manifests, and automatic model-card publishing from a self-hosted GPU runner. On a 6 GB laptop GPU, whisper-small with LoRA reached 22.6% WER on a speaker never seen in training (zero-shot: over 100%); a later config change pushed to main was trained on the self-hosted runner and promoted by the gate at 18.2% WER / 2.8% CER, published as [Suhail1011/whisper-small-malayalam](https://huggingface.co/Suhail1011/whisper-small-malayalam).
 
+**[structured-extraction-qlora](https://github.com/suhail1011/structured-extraction-qlora)**: QLoRA fine-tune (Unsloth) of Qwen3-4B on a 6 GB laptop GPU for entity extraction into a Pydantic schema. On 1,000 held-out Few-NERD sentences, micro F1 rises from 54.0% (zero-shot) to 77.4% and exact match from 20.7% to 55.5%, with bootstrap CIs and a model card generated from the results. Adapter: [Suhail1011/qwen3-4b-entity-extraction-lora](https://huggingface.co/Suhail1011/qwen3-4b-entity-extraction-lora).
+
 ## Open-source
 
 | Project | What it does |
@@ -29,6 +31,7 @@
 | [ai-job-search](https://github.com/suhail1011/ai-job-search) | Local-first AI job application framework built on Claude Code: evaluates postings, tailors CVs, writes cover letters, preps interviews |
 | [whisper-malayalam](https://github.com/suhail1011/whisper-malayalam) | LoRA fine-tuning of Whisper large-v3-turbo for Malayalam: 8.0% CER on an unseen speaker (zero-shot Whisper: >100%, wrong script), with a Malayalam-aware normalizer and bootstrap CIs |
 | [asr-continuous-training](https://github.com/suhail1011/asr-continuous-training) | Continuous-training pipeline for Whisper: pinned data, MLflow, a statistical promotion gate, provenance and Hub publishing; whisper-small at 18.2% WER on an unseen speaker, promoted automatically by the gate |
+| [structured-extraction-qlora](https://github.com/suhail1011/structured-extraction-qlora) | QLoRA fine-tune of Qwen3-4B for entity extraction into a Pydantic schema: micro F1 54.0% → 77.4% on held-out Few-NERD |
 | [custom-asr](https://github.com/suhail1011/custom-asr) | Reproducible noisy-speech ASR benchmark (URGENT 2024, NVIDIA NeMo): clean vs. noisy WER/CER with bootstrap confidence intervals |
 | [asr-dataset-generator](https://github.com/suhail1011/asr-dataset-generator) | Record and package your own ASR datasets |
 | [jira-plugin-ticket-response](https://github.com/suhail1011/jira-plugin-ticket-response) | Atlassian Forge app that answers new Jira tickets with an LLM grounded in Confluence docs (RAG) |
