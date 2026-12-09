@@ -28,7 +28,6 @@
 | Project | What it does |
 | --- | --- |
 | [agentic-rag-blueprint](https://github.com/suhail1011/agentic-rag-blueprint) | Agentic RAG with Pydantic AI and Qdrant: hybrid search, reranking, validated citations, evals |
-| [ai-job-search](https://github.com/suhail1011/ai-job-search) | Local-first AI job application framework built on Claude Code: evaluates postings, tailors CVs, writes cover letters, preps interviews |
 | [whisper-malayalam](https://github.com/suhail1011/whisper-malayalam) | LoRA fine-tuning of Whisper large-v3-turbo for Malayalam: 8.0% CER on an unseen speaker (zero-shot Whisper: >100%, wrong script), with a Malayalam-aware normalizer and bootstrap CIs |
 | [asr-continuous-training](https://github.com/suhail1011/asr-continuous-training) | Continuous-training pipeline for Whisper: pinned data, MLflow, a statistical promotion gate, provenance and Hub publishing; whisper-small at 18.2% WER on an unseen speaker, promoted automatically by the gate |
 | [structured-extraction-qlora](https://github.com/suhail1011/structured-extraction-qlora) | QLoRA fine-tune of Qwen3-4B for entity extraction into a Pydantic schema: micro F1 54.0% → 77.4% on held-out Few-NERD |
