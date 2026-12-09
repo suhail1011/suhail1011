@@ -15,7 +15,7 @@
 
 ## Featured
 
-**[agentic-rag-blueprint](https://github.com/suhail1011/agentic-rag-blueprint)**: production-style agentic RAG with Pydantic AI and Qdrant. Hybrid dense + BM25 search, cross-encoder reranking, citations validated against retrieved text, prompt-injection guardrails, pydantic-evals, FastAPI and Docker. Live demo: [Ask the EU AI Act](https://huggingface.co/spaces/Suhail1011/ask-eu-ai-act) on Hugging Face Spaces. End-to-end evals on 16 questions: section recall, scope correctness and citation checks all 1.00 (Gemini flash-lite).
+**[agentic-rag-blueprint](https://github.com/suhail1011/agentic-rag-blueprint)**: production-style agentic RAG with Pydantic AI and Qdrant. Hybrid dense + BM25 search, cross-encoder reranking, citations validated against retrieved text, prompt-injection guardrails, pydantic-evals, FastAPI and Docker. Live demo: [Ask the EU AI Act](https://huggingface.co/spaces/Suhail1011/ask-eu-ai-act) on Hugging Face Spaces. End-to-end evals on 16 questions (Gemini flash-lite): section recall, scope correctness and citation checks 1.00 on all 16; LLM-judge faithfulness 15/15 in the judged run.
 
 **[whisper-malayalam](https://github.com/suhail1011/whisper-malayalam)**: LoRA fine-tune of Whisper large-v3-turbo for Malayalam, trained on a free Colab T4. It cuts character error rate to 8.0% on a speaker never seen in training (zero-shot Whisper: over 100%, mostly output in the wrong script), measured with a Malayalam-aware normalizer, speaker-disjoint splits and bootstrap confidence intervals. Model: [Suhail1011/whisper-large-v3-turbo-malayalam](https://huggingface.co/Suhail1011/whisper-large-v3-turbo-malayalam).
 
